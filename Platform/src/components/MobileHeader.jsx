@@ -18,7 +18,7 @@ function MobileHeader() {
         <div className="w-8 h-8 bg-gradient-to-br from-[#ff6600] to-[#e55a00] rounded-lg flex items-center justify-center shadow-lg">
           <TrendingUp className="w-4 h-4 text-white" />
         </div>
-        <span className="font-semibold text-white text-sm">Klant in Beeld</span>
+        <span className="font-semibold text-white text-sm">KIB Kern</span>
       </div>
     </header>
   )

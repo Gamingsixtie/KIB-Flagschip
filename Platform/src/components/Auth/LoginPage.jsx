@@ -226,7 +226,7 @@ export default function LoginPage() {
               <Users className="w-7 h-7 text-white" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-white tracking-tight">Klant in Beeld</h1>
+              <h1 className="text-2xl font-bold text-white tracking-tight">KIB Kern</h1>
               <p className="text-white/50 text-sm font-medium">Cito Programma Management</p>
             </div>
           </div>
@@ -274,7 +274,7 @@ export default function LoginPage() {
             <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#003366] to-[#004488] rounded-2xl shadow-xl shadow-[#003366]/25 mb-5">
               <Users className="w-8 h-8 text-white" />
             </div>
-            <h1 className="text-2xl font-bold text-slate-800">Klant in Beeld</h1>
+            <h1 className="text-2xl font-bold text-slate-800">KIB Kern</h1>
             <p className="text-slate-500 mt-1">Cito Programma Management</p>
           </div>
 
@@ -288,7 +288,7 @@ export default function LoginPage() {
             </h2>
             <p className="text-slate-500 mt-2 text-[15px]">
               {mode === 'login' && 'Log in om het programma dashboard te openen'}
-              {mode === 'register' && 'Maak een account aan om toegang te krijgen tot Klant in Beeld'}
+              {mode === 'register' && 'Maak een account aan om toegang te krijgen tot KIB Kern'}
               {mode === 'magic-link' && 'Ontvang een beveiligde login link via email'}
               {mode === 'forgot' && 'Geen probleem, we sturen je een reset link'}
             </p>
@@ -378,7 +378,7 @@ export default function LoginPage() {
               </div>
 
               <PrimaryButton loading={loading}>
-                Inloggen op Klant in Beeld
+                Inloggen op KIB Kern
                 <ArrowRight className="w-4 h-4" />
               </PrimaryButton>
 

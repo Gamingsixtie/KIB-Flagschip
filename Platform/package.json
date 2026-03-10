@@ -1,8 +1,8 @@
 {
-  "name": "klant-in-beeld",
+  "name": "kib-kern",
   "private": true,
   "version": "1.0.0",
-  "description": "Klant in Beeld - Programma Management Platform",
+  "description": "KIB Kern - Programma Management Platform",
   "type": "module",
   "main": "electron/main.js",
   "scripts": {
@@ -16,8 +16,8 @@
     "start": "npm run electron:dev"
   },
   "build": {
-    "appId": "nl.cito.klantinbeeld",
-    "productName": "Klant in Beeld",
+    "appId": "nl.cito.kibkern",
+    "productName": "KIB Kern",
     "directories": {
       "output": "dist-electron"
     },

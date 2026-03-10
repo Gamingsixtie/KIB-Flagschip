@@ -85,7 +85,7 @@ function Sidebar() {
               <TrendingUp className="w-5 h-5" />
             </div>
             <div>
-              <h1 className="font-semibold text-[15px] tracking-tight">Klant in Beeld</h1>
+              <h1 className="font-semibold text-[15px] tracking-tight">KIB Kern</h1>
               <p className="text-[11px] text-white/40 font-medium">Cito Programma</p>
             </div>
           </div>
